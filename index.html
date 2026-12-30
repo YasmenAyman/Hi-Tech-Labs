@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hi-Tech Labs Manager</title>
+  
+  <link rel="preload" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+  <!-- <link href="https://unpkg.com/swiper/swiper-bundle.min.css" rel="stylesheet"> -->
+  <!-- Owl Carousel CSS -->
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.carousel.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/assets/owl.theme.default.min.css">
+  <script src="https://kit.fontawesome.com/ae477d503f.js" crossorigin="anonymous"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="css/main.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+  <!-- Main Navbar -->
+  <div class="container">
+    <nav class="navbar navbar-expand-lg">
+      <div class="w-100 d-flex justify-content-end align-items-center">
+
+        <!-- Logo -->
+        <a class="navbar-brand" href="#"><img src="images/logo.png"></a>
+
+        <!-- Toggle button for small screens -->
+        <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileNav"
+          aria-controls="mobileNav">
+          <i class="fas fa-bars"></i>
+        </button>
+
+        <!-- Desktop Navigation Links -->
+        <div class="collapse navbar-collapse justify-content-end">
+          <ul class="navbar-nav mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#">home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">about</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Call to Action Button -->
+        <div class="btn_group d-flex align-items-center gap-15">
+          <a href="#" class="nav_btn"><span>Download App</span><i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Off-Canvas Sidebar for Mobile -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="mobileNav" aria-labelledby="mobileNavLabel">
+      <div class="offcanvas-header">
+        <!-- <h5 class="offcanvas-title" id="mobileNavLabel">القائمة</h5> -->
+        <button type="button" class="btn-close text-reset" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#">home</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">about</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">features</a></li>
+            <li class="nav-item"><a class="nav-link" href="#">Contact Us</a></li>
+        </ul>
+        <div class="btn_group d-flex align-items-center gap-15 mt-3">
+          <a href="#" class="nav_btn"><span>Download App</span><i class="bi bi-arrow-up-right"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="container">
+    <div class="row align-items-end">
+      <div class="col-lg-6 col-md-6">
+        <h1>Work Faster with <br><span>Hi-Tech</span><br>Labs Manager</h1>
+        <p>
+          Designed for dentists and clinic owners who run one or more dental practices. Take full control of — all from one intuitive mobile app.
+        </p>
+        <div class="d-flex align-items-center gap-20 flex-wrap">
+          <a href="#" class="download_btn">
+            <img src="images/google_play.png">
+          </a>
+          <a href="#" class="download_btn">
+            <img src="images/app_store.png">
+          </a>
+        </div>
+      </div>
+      <div class="col-lg-2 d-md-none d-lg-block"></div>
+      <div class="col-lg-4 col-md-6 right_hero">
+        <h2><img src="images/shield.svg">Top Clinics & Laps</h2>
+        <p class="inter_font">
+          Our experienced professionals use the latest tools to deliver precision care.
+        </p>
+        <div class="statistic d-flex justify-content-between gap-15">
+          <div class="block">
+            <h3 class="inter_font">50<span>k+</span></h3>
+            <h5 class="inter_font">Active Users</h5>
+          </div>
+          <div class="block">
+            <h3 class="inter_font">4.9</h3>
+            <h5 class="inter_font">App Rating</h5>
+          </div>
+          <div class="block">
+            <h3 class="inter_font">200<span>+</span></h3>
+            <h5 class="inter_font">Dentists</h5>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="container">
+    <div class="title">
+      <h2>About <span class="blue">Hi-Tech</span> Labs Manager app</h2>
+      <p>
+        Hi-Tech Labs Manager revolutionizes dental health management by bringing professional care to your fingertips. Our app connects you with top labs and provides comprehensive tools for maintaining optimal oral health.
+      </p>
+    </div>
+    <div class="row g-4 justify-content-center"> 
+      <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+              <img src="images/about_bg_1.png" class="bg">
+              <div class="icon-box">
+                  <img src="images/about_1.svg">
+              </div>
+              <h4>Order Tracking</h4>
+              <p class="inter_font">
+              Monitor your dental health journey with detailed records, treatment history, and personalized insights.
+            </p>
+          </div>
+      </div>
+      <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+              <img src="images/about_bg_2.png" class="bg">
+              <div class="icon-box">
+                  <img src="images/about_2.svg">
+              </div>
+              <h4>Smart Reminders</h4>
+              <p class="inter_font">Never miss an appointment or cleaning session with intelligent notifications and reminders.</p>
+          </div>
+      </div>
+
+      <!-- Card 3: Easy Booking -->
+      <div class="col-md-6 col-lg-4">
+          <div class="card h-100">
+               <img src="images/about_bg_3.png" class="bg">
+              <div class="icon-box">
+                  <img src="images/about_3.svg">
+              </div>
+              <h4>Easy Booking</h4>
+              <p class="inter_font">Schedule appointments with your preferred dentist in seconds. View real-time availability and get instant confirmations.</p>
+          </div>
+      </div>
+  </div>
+  </div>
+</section>
+
+<section class="features">
+  <div class="container">
+    <div class="title">
+      <h2>Essential <span class="blue">Hi-Tech Features</span> <br>for handle orders </h2>
+      <p>
+        With insights from dental experts, RedDent offers an easy-to-use platform for creating, scheduling, and managing content. Its features, including device health monitoring 
+      </p>
+    </div>
+    <!-- Nav tabs -->
+    <ul class="nav nav-tabs" id="myTab" role="tablist">
+      <li class="nav-item" role="presentation">
+        <button class="nav-link active" id="card1-tab" data-bs-toggle="tab" data-bs-target="#card1" type="button" role="tab" aria-controls="card1" aria-selected="true">
+          <div class="card">
+            <h2>01</h2>
+            <h3>Manage clinics & deal with labs</h3>
+          </div>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="card2-tab" data-bs-toggle="tab" data-bs-target="#card2" type="button" role="tab" aria-controls="card2" aria-selected="false">
+          <div class="card">
+            <h2>02</h2>
+            <h3>Customised visuals for each specific lab</h3>
+          </div>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="card3-tab" data-bs-toggle="tab" data-bs-target="#card3" type="button" role="tab" aria-controls="card3" aria-selected="false">
+          <div class="card">
+            <h2>03</h2>
+            <h3>Track and follow your Orders</h3>
+          </div>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="card4-tab" data-bs-toggle="tab" data-bs-target="#card4" type="button" role="tab" aria-controls="card4" aria-selected="false">
+          <div class="card">
+            <h2>04</h2>
+            <h3>Imagen your teeth by illustrations</h3>
+          </div>
+        </button>
+      </li>
+      <li class="nav-item" role="presentation">
+        <button class="nav-link" id="card5-tab" data-bs-toggle="tab" data-bs-target="#card5" type="button" role="tab" aria-controls="card5" aria-selected="false">
+          <div class="card">
+            <h2>05</h2>
+            <h3>Smart Reminders & Notification</h3>
+          </div>
+        </button>
+      </li>
+    </ul>
+
+    <!-- Tab panes -->
+    <div class="tab-content" id="myTabContent">
+      <div class="tab-pane fade show active" id="card1" role="tabpanel" aria-labelledby="card1-tab">
+        <div class="feature_block">
+          <div class="row align-items-center">
+            <img src="images/feature_shape.png" class="feature_shape">
+            <div class="col-md-6">
+              <h2>01</h2>
+              <h3>Manage Clinics & Deal with Labs</h3>
+              <p>
+                Browse through hundreds of verified dental professionals in your area. Filter by specialization, ratings, availability, and insurance acceptance. Read reviews and make informed decisions about your dental care.
+              </p>
+              <ul>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <img src="images/feature_img2.png" class="w-100 h-100">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="card2" role="tabpanel" aria-labelledby="card2-tab">
+        <div class="feature_block">
+          <div class="row align-items-center">
+            <img src="images/feature_shape.png" class="feature_shape">
+            <div class="col-md-6">
+              <h2>01</h2>
+              <h3>Manage Clinics & Deal with Labs</h3>
+              <p>
+                Browse through hundreds of verified dental professionals in your area. Filter by specialization, ratings, availability, and insurance acceptance. Read reviews and make informed decisions about your dental care.
+              </p>
+              <ul>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <img src="images/feature_img2.png" class="w-100 h-100">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="card3" role="tabpanel" aria-labelledby="card3-tab">
+        <div class="feature_block">
+          <div class="row align-items-center">
+            <img src="images/feature_shape.png" class="feature_shape">
+            <div class="col-md-6">
+              <h2>01</h2>
+              <h3>Manage Clinics & Deal with Labs</h3>
+              <p>
+                Browse through hundreds of verified dental professionals in your area. Filter by specialization, ratings, availability, and insurance acceptance. Read reviews and make informed decisions about your dental care.
+              </p>
+              <ul>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <img src="images/feature_img2.png" class="w-100 h-100">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="card4" role="tabpanel" aria-labelledby="card4-tab">
+        <div class="feature_block">
+          <div class="row align-items-center">
+            <img src="images/feature_shape.png" class="feature_shape">
+            <div class="col-md-6">
+              <h2>01</h2>
+              <h3>Manage Clinics & Deal with Labs</h3>
+              <p>
+                Browse through hundreds of verified dental professionals in your area. Filter by specialization, ratings, availability, and insurance acceptance. Read reviews and make informed decisions about your dental care.
+              </p>
+              <ul>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <img src="images/feature_img2.png" class="w-100 h-100">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab-pane fade" id="card5" role="tabpanel" aria-labelledby="card5-tab">
+        <div class="feature_block">
+          <div class="row align-items-center">
+            <img src="images/feature_shape.png" class="feature_shape">
+            <div class="col-md-6">
+              <h2>01</h2>
+              <h3>Manage Clinics & Deal with Labs</h3>
+              <p>
+                Browse through hundreds of verified dental professionals in your area. Filter by specialization, ratings, availability, and insurance acceptance. Read reviews and make informed decisions about your dental care.
+              </p>
+              <ul>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+                <li>Real-time availability checking</li>
+              </ul>
+            </div>
+            <div class="col-md-6">
+              <img src="images/feature_img2.png" class="w-100 h-100">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="customers">
+  <div class="container">
+    <div class="title">
+      <h2>Customers love <br><span class="blue">Hi-Tech Labs Manager app</span></h2>
+      <p>
+        Read inspiring testimonials from users who successfully found jobs using our platform.
+      </p>
+    </div>
+    <div class="row">
+      <div class="col-md-4">
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Sarah Davis</h2>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              Revolutionized my job search! The personalized recommendations helped me land interviews quickly, and the support team was always ready to.
+            </p>
+          </div>
+        </div>
+
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Alex Johnson</h2>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              Using this app made my job search easier and faster. Highly recommend it to everyone!
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Emily Clark</h2>
+                <h3>@Modern calendar lab</h3>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              This platform transformed my job search, making it faster and more efficient!
+            </p>
+          </div>
+        </div>
+
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Michael Smith</h2>
+                <h3>@Untitled App </h3>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              It has completely changed my job search experience! The easy navigation and personalized recommendations helped me find my dream job quickly and efficiently.
+            </p>
+          </div>
+        </div>
+
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Jessica Taylor</h2>
+                <h3>@Modern calendar lab</h3>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              Revolutionized my job search! The personalized recommendations helped me land interviews quickly, and the support team was always ready to.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Dr.David Brown</h2>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              This platform transformed my job search, making it faster and more efficient!
+            </p>
+          </div>
+        </div>
+
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>Mia Thompson</h2>
+                <h3>@Modern calendar lab</h3>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              Simplified my job search and connected me quickly!
+            </p>
+          </div>
+        </div>
+
+        <div class="reveiw_block">
+          <div class="img_box">
+            <img src="images/user.png">
+          </div>
+          <div>
+            <div class="d-flex align-items-center gap-15">
+              <div>
+                <h2>James Wilson</h2>
+              </div>
+              <img src="images/verified.png">
+            </div>
+            <p>
+              Streamlined my job search and saved me time!
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="div_shadow">
+      <a href="#" class="btn"><img src="images/users.png"> Trusted by 17,000+ users</a>
+    </div>
+  </div>
+</section>
+
+<section class="download_sec">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-6">
+        <h2>Ready to Transform Your Dental Management?</h2>
+        <p>
+          Join thousands of happy users who have revolutionized their dental health journey with High-tech manager.
+        </p>
+        <div class="d-flex align-items-center gap-20 flex-wrap">
+          <a href="#" class="download_btn">
+            <img src="images/google_play.png">
+          </a>
+          <a href="#" class="download_btn">
+            <img src="images/app_store.png">
+          </a>
+        </div>
+        <div class="d-flex align-items-center gap-15 mt-5 flex-wrap mb-3">
+          <ul class="stars d-flex">
+            <li><i class="bi bi-star-fill"></i></li>
+            <li><i class="bi bi-star-fill"></i></li>
+            <li><i class="bi bi-star-fill"></i></li>
+            <li><i class="bi bi-star-fill"></i></li>
+            <li><i class="bi bi-star-fill"></i></li>
+          </ul>
+          <h5>4.9 out of 5 stars from 10,000+ reviews</h5>
+        </div>
+      </div>
+      <div class="col-lg-6">
+        <img src="images/download_img.png" class="w-100">
+      </div>  
+    </div>
+  </div>    
+</section>
+
+<section class="contact">
+  <div class="container">
+      <div class="row g-5 g-sm-2 justify-content-center">
+
+          <!-- Left Column: Info and Socials -->
+          <div class="col-12 col-lg-6 mb-3 mb-lg-0">
+              <div class="d-flex flex-column h-100 me-lg-5">
+                  
+                  <!-- Header -->
+                  <div class="mb-4">
+                      <h2 class="inter_font">Get in Touch</h2>
+                      <p class="inter_font">
+                          Have questions? We'd love to hear from you. Send us a message and we'll respond as soon as possible.
+                      </p>
+                      <ul class="info">
+                        <li>
+                          <i class="bi bi-envelope-fill"></i>
+                          <div>
+                            <h5>Email</h5>
+                            <span>support@dentacare.com</span>
+                          </div>
+                        </li>
+                        <li>
+                          <i class="bi bi-telephone-fill"></i>
+                          <div>
+                            <h5>Phone</h5>
+                            <span>0123456789</span>
+                          </div>
+                        </li>
+                        <li>
+                          <i class="bi bi-geo-alt-fill"></i>
+                          <div>
+                            <h5>Office</h5>
+                            <span>123 Dental Street, Healthcare City, HC 12345</span>
+                          </div>
+                        </li>
+                      </ul>
+                  </div>
+                  <div>
+                    <h5>Follow Us</h5>
+                    <ul class="list-inline social">
+                      <li class="list-inline-item"><a href="#"><i class="bi bi-facebook"></i></a></li>
+                      <li class="list-inline-item"><a href="#"><i class="bi bi-twitter"></i></a></li>
+                      <li class="list-inline-item"><a href="#"><i class="bi bi-instagram"></i></a></li>
+                      <li class="list-inline-item"><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+                    </ul>
+                  </div>
+              </div>
+          </div>
+
+          <!-- Right Column: Appointment Form -->
+          <div class="col-12 col-lg-6">
+            <form id="appointmentForm">
+                  
+                  <!-- Name and Phone - Row -->
+                  <div class="row g-4 mb-4">
+                      <div class="col-sm-6">
+                          <label for="fullName" class="form-label small fw-medium text-dark">Full name</label>
+                          <input type="text" id="fullName" class="form-control p-3" placeholder="John Carter" required>
+                      </div>
+                      <div class="col-sm-6">
+                          <label for="phoneNumber" class="form-label small fw-medium text-dark">Phone number</label>
+                          <input type="tel" id="phoneNumber" class="form-control p-3" placeholder="0123456789" required>
+                      </div>
+                  </div>
+
+                  <!-- Service and Date - Row -->
+                  <div class="row g-4 mb-4">
+                      <div class="col-sm-6">
+                          <label for="service" class="form-label small fw-medium text-dark">Choose service</label>
+                          <div class="position-relative">
+                              <select id="service" class="form-select p-3" required>
+                                  <option value="emergency">Emergency Dental Care</option>
+                                  <option value="checkup">Regular Check-up</option>
+                                  <option value="cleaning">Teeth Cleaning</option>
+                              </select>
+                              <i class="bi bi-chevron-down position-absolute top-50 end-0 translate-middle-y me-3 text-muted" style="font-size: 0.8rem;"></i>
+                          </div>
+                      </div>
+                      <div class="col-sm-6">
+                          <label for="scheduleDate" class="form-label small fw-medium text-dark">Schedule a Date</label>
+                          <div class="position-relative">
+                              <input type="date" id="scheduleDate" class="form-control p-3" required>
+                          </div>
+                      </div>
+                  </div>
+
+                  <!-- Message -->
+                  <div class="mb-4">
+                      <label for="message" class="form-label small fw-medium text-dark">Message</label>
+                      <textarea id="message" rows="4" class="form-control p-3" placeholder="Tell us how we can help you..."></textarea>
+                  </div>
+
+                  <div class="mb-4">
+                      <div class="file-drop-area">
+                          <i class="bi bi-upload display-6"></i>
+                          <p class="mt-3">
+                            <span style="cursor: pointer;" onclick="document.getElementById('fileUpload').click()">Select your file Or drag and drop</span>
+                          </p>
+                          <p class="small text-muted mb-3" style="font-size: 11px;color: #808080;">png, pdf, jpg, .docx accepted</p>
+                          <input type="file" id="fileUpload" class="d-none" multiple accept=".png,.pdf,.jpg,.jpeg,.docx">
+                          <button type="button" class="btn" onclick="document.getElementById('fileUpload').click()">browse</button>
+                      </div>
+                  </div>
+
+                  <!-- Submit Button -->
+                  <button type="submit" class="btn">
+                      Make An Appointment
+                  </button>
+              </form>
+          </div>
+          
+      </div>
+  </div>
+</section>
+
+<div class="footer">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-3 footer-logo mb-3">
+        <img src="images/logo.png" alt="Logo">
+        <p>
+          Your trusted partner for comprehensive dental health management and care.
+        </p>
+        <ul class="list-inline social">
+          <li class="list-inline-item"><a href="#"><i class="bi bi-facebook"></i></a></li>
+          <li class="list-inline-item"><a href="#"><i class="bi bi-twitter"></i></a></li>
+          <li class="list-inline-item"><a href="#"><i class="bi bi-instagram"></i></a></li>
+          <li class="list-inline-item"><a href="#"><i class="fab fa-linkedin-in"></i></a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-3">
+        <h5>Company</h5>
+        <ul class="list-unstyled links">
+          <li><a href="#">home</a></li>
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Features</a></li>
+          <li><a href="#">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-md-6 mb-3">
+        <h5>Support</h5>
+        <ul class="list-unstyled links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Contact Us</a></li>
+          <li><a href="#">Privacy Policy</a></li> 
+          <li><a href="#">Terms of Service</a></li> 
+        </ul>
+      </div>
+
+      <div class="col-lg-3 mb-3">
+        <ul class="info">
+          <li><i class="bi bi-envelope-fill"></i>support@dentacare.com</li>
+          <li><i class="bi bi-telephone-fill"></i>0123456789</li>
+          <li><i class="bi bi-geo-alt-fill"></i>123 Dental Street, Healthcare City, HC 12345</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="copyright">
+  <div class="container">
+    <hr>
+    <p class="d-flex align-items-center justify-content-center">
+      Developed by
+      <a href="#"><img src="images/tqnia_logo2.png"></a>
+      All rights reserved
+    </p>
+  </div>
+</div>
+ 
+
+<!-- jQuery -->
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<!-- <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script> -->
+<script src="https://cdn.jsdelivr.net/npm/owl.carousel@2.3.4/dist/owl.carousel.min.js"></script>
+<script>
+  document.addEventListener('DOMContentLoaded', function () {
+    // كل زرار تاب جوه #myTab
+    const tabTriggers = document.querySelectorAll('#myTab [data-bs-toggle="tab"]');
+    if (!tabTriggers.length) return;
+
+    let currentIndex = 0;
+
+    // دالة بتقلب للتاب اللي بعده
+    function showNextTab() {
+      currentIndex = (currentIndex + 1) % tabTriggers.length; // لو وصلنا لآخر تاب نرجع للأول
+      const nextTrigger = tabTriggers[currentIndex];
+      const tab = new bootstrap.Tab(nextTrigger);
+      tab.show();
+    }
+
+    let autoRotate = setInterval(showNextTab, 5000);
+
+    tabTriggers.forEach(btn => {
+      btn.addEventListener('click', function () {
+        clearInterval(autoRotate);
+      });
+    });
+  });
+</script>
+
+
+</body>
+</html>
